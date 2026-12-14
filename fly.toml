@@ -1,0 +1,31 @@
+# Fly.io — استضافة بحجم قرص دائم (مناسب لحفظ بيانات المشاركين الحقيقية)
+# يتطلب إنشاء الحجم يدوياً:
+#   fly volumes create captcha_data --size 1 --region iad
+# ثم: fly deploy
+# ملاحظة: الخطة المجانية على Fly تشمل رصيداً شهرياً صغيراً؛ الحجم (volume) يُحاسب
+# بسعر زهيد تقريباً، وتلزم بطاقة تحقق. راجع fly.io/docs/about/pricing قبل النشر.
+
+app = "arabic-captcha-lab"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[mounts]
+  source = "captcha_data"
+  destination = "/data"
+
+[env]
+  NODE_ENV = "production"
+  DATA_DIR = "/data"
+  UPLOAD_DIR = "/data/uploads"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+# متغيرات سرية تُضبط بسطر أوامر ولا تكتب هنا:
+#   fly secrets set SESSION_SECRET=... ADMIN_USERNAME=admin ADMIN_PASSWORD=...

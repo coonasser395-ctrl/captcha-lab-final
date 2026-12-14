@@ -1,0 +1,20 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "الرئيسية"
+    },
+    {
+      "path": "/questionnaire",
+      "title": "بيانات المشارك"
+    },
+    {
+      "path": "/admin-login",
+      "title": "دخول المدير"
+    },
+    {
+      "path": "/admin",
+      "title": "لوحة الإدارة"
+    }
+  ]
+}

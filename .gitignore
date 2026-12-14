@@ -1,0 +1,17 @@
+# Node / نشر
+node_modules/
+npm-debug.log*
+data/store.json
+public/uploads/
+.env
+.env.local
+.DS_Store
+
+# ملفات مرجعية غير مطلوبة في بنية النشر الحديثة (موجودة في الأرشيف الأصلي فقط)
+# الشرطة المائلة الأولى تثبت النمط على جذر المستودع حتى لا يتجاهل صور public/media
+/captcha_app/
+/captcha_timer/
+/java-backend/
+/Dataset/
+/media/
+/db.sqlite3

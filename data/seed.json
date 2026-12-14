@@ -1,0 +1,686 @@
+{
+  "nextParticipantNumber": 1,
+  "sections": [
+    {
+      "id": 1,
+      "order": 1,
+      "name": "JSMA | خط الرقعة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 1,
+          "fileName": "captcha_images/dataset/Ruq‘ah/Secured/Meaningful/captcha_116_secured.png",
+          "path": "/media/captcha_images/dataset/Ruq‘ah/Secured/Meaningful/captcha_116_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "order": 2,
+      "name": "JSMA | خط الرقعة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 2,
+          "fileName": "captcha_images/dataset/Ruq‘ah/Secured/Meaningless/captcha_101_secured.png",
+          "path": "/media/captcha_images/dataset/Ruq‘ah/Secured/Meaningless/captcha_101_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "order": 3,
+      "name": "JSMA | خط الديواني | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 3,
+          "fileName": "captcha_images/dataset/Diwani/Secured/Meaningful/captcha_25_secured.png",
+          "path": "/media/captcha_images/dataset/Diwani/Secured/Meaningful/captcha_25_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "order": 4,
+      "name": "JSMA | خط الديواني | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 4,
+          "fileName": "captcha_images/dataset/Diwani/Secured/Meaningless/captcha_87_secured.png",
+          "path": "/media/captcha_images/dataset/Diwani/Secured/Meaningless/captcha_87_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "order": 5,
+      "name": "JSMA | خط الفارسي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 5,
+          "fileName": "captcha_images/dataset/Farsi/Secured/Meaningful/captcha_9_secured.png",
+          "path": "/media/captcha_images/dataset/Farsi/Secured/Meaningful/captcha_9_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "order": 6,
+      "name": "JSMA | خط الفارسي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 6,
+          "fileName": "captcha_images/dataset/Farsi/Secured/Meaningless/captcha_98_secured.png",
+          "path": "/media/captcha_images/dataset/Farsi/Secured/Meaningless/captcha_98_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "order": 7,
+      "name": "JSMA | خط الديواني الجلي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 7,
+          "fileName": "captcha_images/dataset/Diwani Jali/Secured/Meaningful/captcha_8_secured.png",
+          "path": "/media/captcha_images/dataset/Diwani Jali/Secured/Meaningful/captcha_8_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "order": 8,
+      "name": "JSMA | خط الديواني الجلي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 8,
+          "fileName": "captcha_images/dataset/Diwani Jali/Secured/Meaningless/captcha_69_secured.png",
+          "path": "/media/captcha_images/dataset/Diwani Jali/Secured/Meaningless/captcha_69_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "order": 9,
+      "name": "JSMA | خط الإجازة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 9,
+          "fileName": "captcha_images/dataset/Ijazah/Secured/Meaningful/captcha_10_secured.png",
+          "path": "/media/captcha_images/dataset/Ijazah/Secured/Meaningful/captcha_10_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "order": 10,
+      "name": "JSMA | خط الإجازة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 10,
+          "fileName": "captcha_images/dataset/Ijazah/Secured/Meaningless/captcha_93_secured.png",
+          "path": "/media/captcha_images/dataset/Ijazah/Secured/Meaningless/captcha_93_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "order": 11,
+      "name": "JSMA | خط الشَكستة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 11,
+          "fileName": "captcha_images/dataset/Shikasta/Secured/Meaningful/captcha_131_secured.png",
+          "path": "/media/captcha_images/dataset/Shikasta/Secured/Meaningful/captcha_131_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "order": 12,
+      "name": "JSMA | خط الشَكستة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 12,
+          "fileName": "captcha_images/dataset/Shikasta/Secured/Meaningless/captcha_90_secured.png",
+          "path": "/media/captcha_images/dataset/Shikasta/Secured/Meaningless/captcha_90_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "order": 13,
+      "name": "JSMA | خط المغربي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 13,
+          "fileName": "captcha_images/dataset/Maghribi/Secured/Meaningful/captcha_32_secured.png",
+          "path": "/media/captcha_images/dataset/Maghribi/Secured/Meaningful/captcha_32_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "order": 14,
+      "name": "JSMA | خط المغربي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 14,
+          "fileName": "captcha_images/dataset/Maghribi/Secured/Meaningless/captcha_61_secured.png",
+          "path": "/media/captcha_images/dataset/Maghribi/Secured/Meaningless/captcha_61_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "order": 15,
+      "name": "JSMA | خط السنبلّي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 15,
+          "fileName": "captcha_images/dataset/Sunbuli/Secured/Meaningful/captcha_35_secured.png",
+          "path": "/media/captcha_images/dataset/Sunbuli/Secured/Meaningful/captcha_35_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "order": 16,
+      "name": "JSMA | خط السنبلّي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 16,
+          "fileName": "captcha_images/dataset/Sunbuli/Secured/Meaningless/captcha_86_secured.png",
+          "path": "/media/captcha_images/dataset/Sunbuli/Secured/Meaningless/captcha_86_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "order": 17,
+      "name": "JSMA | خط الكوفي المربع | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 17,
+          "fileName": "captcha_images/dataset/Square Kufic/Secured/Meaningful/captcha_36_secured.png",
+          "path": "/media/captcha_images/dataset/Square Kufic/Secured/Meaningful/captcha_36_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "order": 18,
+      "name": "JSMA | خط الكوفي المربع | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 18,
+          "fileName": "captcha_images/dataset/Square Kufic/Secured/Meaningless/captcha_105_secured.png",
+          "path": "/media/captcha_images/dataset/Square Kufic/Secured/Meaningless/captcha_105_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "order": 19,
+      "name": "JSMA | خط الأندلسي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 19,
+          "fileName": "captcha_images/dataset/Andalusi/Secured/Meaningful/captcha_39_secured.png",
+          "path": "/media/captcha_images/dataset/Andalusi/Secured/Meaningful/captcha_39_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "order": 20,
+      "name": "JSMA | خط الأندلسي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 20,
+          "fileName": "captcha_images/dataset/Andalusi/Secured/Meaningless/captcha_73_secured.png",
+          "path": "/media/captcha_images/dataset/Andalusi/Secured/Meaningless/captcha_73_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "order": 21,
+      "name": "JSMA | خط البَتّار | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 21,
+          "fileName": "captcha_images/dataset/Al-Battar/Secured/Meaningful/captcha_130_secured.png",
+          "path": "/media/captcha_images/dataset/Al-Battar/Secured/Meaningful/captcha_130_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "order": 22,
+      "name": "JSMA | خط البَتّار | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 22,
+          "fileName": "captcha_images/dataset/Al-Battar/Secured/Meaningless/captcha_72_secured.png",
+          "path": "/media/captcha_images/dataset/Al-Battar/Secured/Meaningless/captcha_72_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "order": 23,
+      "name": "JSMA | خط الغريب الحجازي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 23,
+          "fileName": "captcha_images/dataset/Al-Gharib Al-Hijazi/Secured/Meaningful/captcha_120_secured.png",
+          "path": "/media/captcha_images/dataset/Al-Gharib Al-Hijazi/Secured/Meaningful/captcha_120_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "order": 24,
+      "name": "JSMA | خط الغريب الحجازي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 24,
+          "fileName": "captcha_images/dataset/Al-Gharib Al-Hijazi/Secured/Meaningless/captcha_81_secured.png",
+          "path": "/media/captcha_images/dataset/Al-Gharib Al-Hijazi/Secured/Meaningless/captcha_81_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "order": 25,
+      "name": "JSMA | خط الثلث المزخرف | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 25,
+          "fileName": "captcha_images/dataset/Decorative Thuluth/Secured/Meaningful/captcha_113_secured.png",
+          "path": "/media/captcha_images/dataset/Decorative Thuluth/Secured/Meaningful/captcha_113_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "order": 26,
+      "name": "JSMA | خط الثلث المزخرف | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 26,
+          "fileName": "captcha_images/dataset/Decorative Thuluth/Secured/Meaningless/captcha_88_secured.png",
+          "path": "/media/captcha_images/dataset/Decorative Thuluth/Secured/Meaningless/captcha_88_secured.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "order": 27,
+      "name": "بدون JSMA | خط الرقعة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 27,
+          "fileName": "captcha_images/dataset/Ruq‘ah/Original/Meaningful/captcha_114_original.png",
+          "path": "/media/captcha_images/dataset/Ruq‘ah/Original/Meaningful/captcha_114_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "order": 28,
+      "name": "بدون JSMA | خط الرقعة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 28,
+          "fileName": "captcha_images/dataset/Ruq‘ah/Original/Meaningless/captcha_99_original.png",
+          "path": "/media/captcha_images/dataset/Ruq‘ah/Original/Meaningless/captcha_99_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "order": 29,
+      "name": "بدون JSMA | خط الديواني | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 29,
+          "fileName": "captcha_images/dataset/Diwani/Original/Meaningful/captcha_128_original.png",
+          "path": "/media/captcha_images/dataset/Diwani/Original/Meaningful/captcha_128_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "order": 30,
+      "name": "بدون JSMA | خط الديواني | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 30,
+          "fileName": "captcha_images/dataset/Diwani/Original/Meaningless/captcha_88_original.png",
+          "path": "/media/captcha_images/dataset/Diwani/Original/Meaningless/captcha_88_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "order": 31,
+      "name": "بدون JSMA | خط الفارسي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 31,
+          "fileName": "captcha_images/dataset/Farsi/Original/Meaningful/captcha_3_original.png",
+          "path": "/media/captcha_images/dataset/Farsi/Original/Meaningful/captcha_3_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "order": 32,
+      "name": "بدون JSMA | خط الفارسي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 32,
+          "fileName": "captcha_images/dataset/Farsi/Original/Meaningless/captcha_63_original.png",
+          "path": "/media/captcha_images/dataset/Farsi/Original/Meaningless/captcha_63_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "order": 33,
+      "name": "بدون JSMA | خط الديواني الجلي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 33,
+          "fileName": "captcha_images/dataset/Diwani Jali/Original/Meaningful/captcha_124_original.png",
+          "path": "/media/captcha_images/dataset/Diwani Jali/Original/Meaningful/captcha_124_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "order": 34,
+      "name": "بدون JSMA | خط الديواني الجلي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 34,
+          "fileName": "captcha_images/dataset/Diwani Jali/Original/Meaningless/captcha_78_original.png",
+          "path": "/media/captcha_images/dataset/Diwani Jali/Original/Meaningless/captcha_78_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "order": 35,
+      "name": "بدون JSMA | خط الإجازة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 35,
+          "fileName": "captcha_images/dataset/Ijazah/Original/Meaningful/captcha_110_original.png",
+          "path": "/media/captcha_images/dataset/Ijazah/Original/Meaningful/captcha_110_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "order": 36,
+      "name": "بدون JSMA | خط الإجازة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 36,
+          "fileName": "captcha_images/dataset/Ijazah/Original/Meaningless/captcha_103_original.png",
+          "path": "/media/captcha_images/dataset/Ijazah/Original/Meaningless/captcha_103_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "order": 37,
+      "name": "بدون JSMA | خط الشَكستة | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 37,
+          "fileName": "captcha_images/dataset/Shikasta/Original/Meaningful/captcha_5_original.png",
+          "path": "/media/captcha_images/dataset/Shikasta/Original/Meaningful/captcha_5_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "order": 38,
+      "name": "بدون JSMA | خط الشَكستة | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 38,
+          "fileName": "captcha_images/dataset/Shikasta/Original/Meaningless/captcha_80_original.png",
+          "path": "/media/captcha_images/dataset/Shikasta/Original/Meaningless/captcha_80_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "order": 39,
+      "name": "بدون JSMA | خط المغربي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 39,
+          "fileName": "captcha_images/dataset/Maghribi/Original/Meaningful/captcha_15_original.png",
+          "path": "/media/captcha_images/dataset/Maghribi/Original/Meaningful/captcha_15_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "order": 40,
+      "name": "بدون JSMA | خط المغربي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 40,
+          "fileName": "captcha_images/dataset/Maghribi/Original/Meaningless/captcha_100_original.png",
+          "path": "/media/captcha_images/dataset/Maghribi/Original/Meaningless/captcha_100_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "order": 41,
+      "name": "بدون JSMA | خط السنبلّي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 41,
+          "fileName": "captcha_images/dataset/Sunbuli/Original/Meaningful/captcha_2_original.png",
+          "path": "/media/captcha_images/dataset/Sunbuli/Original/Meaningful/captcha_2_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "order": 42,
+      "name": "بدون JSMA | خط السنبلّي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 42,
+          "fileName": "captcha_images/dataset/Sunbuli/Original/Meaningless/captcha_62_original.png",
+          "path": "/media/captcha_images/dataset/Sunbuli/Original/Meaningless/captcha_62_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "order": 43,
+      "name": "بدون JSMA | خط الكوفي المربع | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 43,
+          "fileName": "captcha_images/dataset/Square Kufic/Original/Meaningful/captcha_134_original.png",
+          "path": "/media/captcha_images/dataset/Square Kufic/Original/Meaningful/captcha_134_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "order": 44,
+      "name": "بدون JSMA | خط الكوفي المربع | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 44,
+          "fileName": "captcha_images/dataset/Square Kufic/Original/Meaningless/captcha_74_original.png",
+          "path": "/media/captcha_images/dataset/Square Kufic/Original/Meaningless/captcha_74_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "order": 45,
+      "name": "بدون JSMA | خط الأندلسي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 45,
+          "fileName": "captcha_images/dataset/Andalusi/Original/Meaningful/captcha_16_original.png",
+          "path": "/media/captcha_images/dataset/Andalusi/Original/Meaningful/captcha_16_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "order": 46,
+      "name": "بدون JSMA | خط الأندلسي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 46,
+          "fileName": "captcha_images/dataset/Andalusi/Original/Meaningless/captcha_80_original.png",
+          "path": "/media/captcha_images/dataset/Andalusi/Original/Meaningless/captcha_80_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "order": 47,
+      "name": "بدون JSMA | خط البَتّار | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 47,
+          "fileName": "captcha_images/dataset/Al-Battar/Original/Meaningful/captcha_111_original.png",
+          "path": "/media/captcha_images/dataset/Al-Battar/Original/Meaningful/captcha_111_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "order": 48,
+      "name": "بدون JSMA | خط البَتّار | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 48,
+          "fileName": "captcha_images/dataset/Al-Battar/Original/Meaningless/captcha_69_original.png",
+          "path": "/media/captcha_images/dataset/Al-Battar/Original/Meaningless/captcha_69_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "order": 49,
+      "name": "بدون JSMA | خط الغريب الحجازي | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 49,
+          "fileName": "captcha_images/dataset/Al-Gharib Al-Hijazi/Original/Meaningful/captcha_19_original.png",
+          "path": "/media/captcha_images/dataset/Al-Gharib Al-Hijazi/Original/Meaningful/captcha_19_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "order": 50,
+      "name": "بدون JSMA | خط الغريب الحجازي | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 50,
+          "fileName": "captcha_images/dataset/Al-Gharib Al-Hijazi/Original/Meaningless/captcha_107_original.png",
+          "path": "/media/captcha_images/dataset/Al-Gharib Al-Hijazi/Original/Meaningless/captcha_107_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "order": 51,
+      "name": "بدون JSMA | خط الثلث المزخرف | كلمات ذات معنى",
+      "images": [
+        {
+          "id": 51,
+          "fileName": "captcha_images/dataset/Decorative Thuluth/Original/Meaningful/captcha_117_original.png",
+          "path": "/media/captcha_images/dataset/Decorative Thuluth/Original/Meaningful/captcha_117_original.png",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "order": 52,
+      "name": "بدون JSMA | خط الثلث المزخرف | كلمات بلا معنى",
+      "images": [
+        {
+          "id": 52,
+          "fileName": "captcha_images/dataset/Decorative Thuluth/Original/Meaningless/captcha_105_original.png",
+          "path": "/media/captcha_images/dataset/Decorative Thuluth/Original/Meaningless/captcha_105_original.png",
+          "order": 1
+        }
+      ]
+    }
+  ],
+  "participants": [],
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  }
+}

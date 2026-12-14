@@ -1,0 +1,26 @@
+# Render.com — خدمة ويب مجانية (خطة Free)
+# ملاحظة مهمة: القرص في الخطة المجانية مؤقت؛ تُمسح data/store.json والصور المرفوعة
+# عند إعادة النشر أو توقف الخدمة. هذا الملف مناسب للتجربة، ولحفظ البيانات الحقيقية
+# استخدم قرصاً دائماً (Fly volume / Oracle VM) أو قاعدة بيانات خارجية.
+services:
+  - type: web
+    name: arabic-captcha-lab
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: "production"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false   # اضبطها يدوياً في لوحة Render: Environment
+      - key: DATABASE_URL
+        sync: false   # رابط Postgres من Supabase (Transaction pooler) — اضبطه يدوياً لحفظ دائم

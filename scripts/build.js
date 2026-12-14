@@ -1,0 +1,1 @@
+const fs=require('fs');const path=require('path');const p=path.join(__dirname,'..','public','manus-routes.json');fs.writeFileSync(p,JSON.stringify({routes:[{path:'/',title:'الرئيسية'},{path:'/questionnaire',title:'بيانات المشارك'},{path:'/admin-login',title:'دخول المدير'},{path:'/admin',title:'لوحة الإدارة'}]},null,2));console.log('Netlify static assets ready');

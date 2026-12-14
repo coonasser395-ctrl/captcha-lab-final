@@ -1,0 +1,20 @@
+node_modules/
+npm-debug.log*
+.git/
+.gitignore
+Dockerfile*
+.dockerignore
+fly.toml
+render.yaml
+.env
+.env.example
+data/store.json
+public/uploads/
+
+# ملفات الأرشيف المرجعية (النسخة القديمة Django والصور المكررة) غير مطلوبة للبناء
+/captcha_app/
+/captcha_timer/
+/java-backend/
+/Dataset/
+/media/
+/db.sqlite3
